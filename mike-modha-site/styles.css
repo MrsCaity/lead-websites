@@ -30,12 +30,16 @@ body {
   line-height: 1.65;
   font-size: 1.0625rem;
   -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 
 a { color: var(--navy-soft); text-decoration: none; }
 a:hover { color: var(--brass); }
+::selection { background: var(--brass); color: var(--white); }
+a:focus-visible, .btn:focus-visible, button:focus-visible { outline: 3px solid var(--brass-light); outline-offset: 2px; }
+[id] { scroll-margin-top: 92px; }
 
 .container {
   width: min(1160px, 92%);
@@ -49,7 +53,7 @@ h1, h2, h3 {
   font-weight: 600;
 }
 
-h1 { font-size: clamp(2.4rem, 5.4vw, 3.9rem); letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.15rem, 5.4vw, 3.9rem); letter-spacing: -0.01em; }
 h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); margin-bottom: 0.6em; }
 h3 { font-size: 1.3rem; margin-bottom: 0.4em; }
 
@@ -113,6 +117,7 @@ section { padding: 4.5rem 0; }
   font-weight: 500;
   font-size: 0.98rem;
 }
+.main-nav a:not(.btn) { display: inline-block; padding: 0.65rem 0.1rem; }
 .main-nav a:hover, .main-nav a[aria-current="page"] { color: var(--brass); }
 
 /* ---------- Buttons ---------- */
@@ -131,7 +136,7 @@ section { padding: 4.5rem 0; }
 .btn-call {
   background: var(--brass);
   color: var(--white);
-  padding: 0.6rem 1.3rem;
+  padding: 0.72rem 1.35rem;
   font-size: 0.95rem;
 }
 .btn-call:hover { background: var(--brass-light); color: var(--white); }
@@ -375,4 +380,62 @@ form.consult .btn { width: 100%; cursor: pointer; }
   .logo { align-items: center; }
   .main-nav { justify-content: center; flex-wrap: wrap; }
   .hero-actions .btn { width: 100%; }
+  .card { padding: 1.5rem 1.3rem; }
+  .service-card .card-body { padding: 1.4rem 1.3rem 1.6rem; }
+  form.consult { padding: 1.5rem 1.2rem; }
+}
+
+/* ---------- WOW layer ---------- */
+@keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+/* Full-bleed hero: photo spans the section, gradient overlay, copy on top */
+.hero { position: relative; overflow: hidden; }
+.hero-grid { display: block; min-height: 0; }
+.hero-media { position: absolute; inset: 0; left: 36%; min-height: 0; }
+.hero::before {
+  content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+  background: linear-gradient(95deg, var(--navy-deep) 30%, rgba(10, 24, 40, 0.85) 56%, rgba(10, 24, 40, 0.28) 82%);
+}
+.hero-copy { position: relative; z-index: 2; max-width: 660px; padding: 6.5rem 3rem 6.5rem max(4vw, 2rem); }
+.hero .eyebrow {
+  border: 1px solid rgba(201, 163, 92, 0.55);
+  background: rgba(176, 141, 79, 0.14);
+  border-radius: 999px;
+  padding: 0.45em 1.05em;
+}
+.hero-copy > * { animation: rise 0.8s cubic-bezier(0.2, 0.6, 0.2, 1) both; }
+.hero-copy h1 { animation-delay: 0.08s; }
+.hero-copy p { animation-delay: 0.2s; }
+.hero-copy .hero-actions { animation-delay: 0.32s; }
+@media (max-width: 900px) {
+  .hero-media { left: 0; height: auto; }
+  .hero::before { background: linear-gradient(180deg, rgba(10, 24, 40, 0.93) 22%, rgba(10, 24, 40, 0.78) 60%, rgba(10, 24, 40, 0.62)); }
+  .hero-copy { padding: 3.8rem 1.4rem; max-width: none; }
+}
+
+/* Motion: card lift, image zoom */
+.card, .service-card { transition: opacity 0.6s ease, transform 0.6s ease, box-shadow 0.25s ease; }
+.card:hover, .service-card:hover { transform: translateY(-4px); box-shadow: 0 20px 38px rgba(16, 36, 58, 0.16); }
+.service-card img { transition: transform 0.6s ease; }
+.service-card:hover img { transform: scale(1.05); }
+.split img { transition: transform 0.6s ease; }
+.split:hover img { transform: scale(1.02); }
+
+/* Scroll reveal (hidden state only applies when JS adds .js) */
+.js .card:not(.inview), .js .service-card:not(.inview), .js .step:not(.inview),
+.js .split:not(.inview) { opacity: 0; transform: translateY(16px); }
+.split, .step { transition: opacity 0.6s ease, transform 0.6s ease; }
+
+/* Mobile call bar */
+.call-bar { display: none; }
+@media (max-width: 640px) {
+  body { padding-bottom: 58px; }
+  .call-bar { display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 80; box-shadow: 0 -4px 18px rgba(0, 0, 0, 0.22); }
+  .call-bar a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 56px; padding-bottom: env(safe-area-inset-bottom); font-weight: 700; font-size: 1rem; }
+  .call-bar-call { background: var(--brass); color: var(--white); }
+  .call-bar-text { background: var(--navy-deep); color: var(--white); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
