@@ -1,0 +1,178 @@
+/* Blue Skies Kitchen and Bath — styles.css */
+:root{
+  --navy:#16324F;
+  --navy-dark:#0E2338;
+  --sky:#3E7CB1;
+  --sky-light:#7FB2D9;
+  --sky-pale:#EAF2F9;
+  --cream:#FAF7F2;
+  --white:#FFFFFF;
+  --charcoal:#2B2B2B;
+  --muted:#5A6672;
+  --gold:#E8A33D;
+  --border:#DCE5EC;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,50,79,.12);
+  --max:1180px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  color:var(--charcoal);
+  background:var(--cream);
+  line-height:1.65;
+  font-size:17px;
+}
+h1,h2,h3,.serif{
+  font-family:"Fraunces",Georgia,"Times New Roman",serif;
+  color:var(--navy);
+  line-height:1.2;
+  font-weight:600;
+}
+h1{font-size:clamp(2.1rem,5vw,3.4rem);letter-spacing:-.01em}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);margin-bottom:.6em}
+h3{font-size:1.25rem;margin-bottom:.4em}
+p{margin-bottom:1em}
+a{color:var(--sky);text-decoration:none}
+a:hover{text-decoration:underline}
+img{max-width:100%;display:block}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+.section{padding:72px 0}
+.section.alt{background:var(--white)}
+.section.sky{background:var(--sky-pale)}
+.lead{font-size:1.15rem;color:var(--muted);max-width:46em}
+.eyebrow{
+  text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;
+  color:var(--sky);margin-bottom:.7em;display:block;
+}
+
+/* Header */
+.topbar{background:var(--navy-dark);color:#D7E5F2;font-size:.88rem}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:8px;padding-bottom:8px;flex-wrap:wrap}
+.topbar a{color:#fff;font-weight:600}
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.97);
+  border-bottom:1px solid var(--border);backdrop-filter:blur(6px);
+}
+header.site .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-top:14px;padding-bottom:14px}
+.logo{font-family:"Fraunces",Georgia,serif;font-size:1.35rem;font-weight:700;color:var(--navy);line-height:1.1}
+.logo span{display:block;font-family:"Inter",sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sky);font-weight:700}
+.logo:hover{text-decoration:none}
+nav.main{display:flex;gap:26px;align-items:center}
+nav.main a{color:var(--navy);font-weight:600;font-size:.98rem}
+nav.main a:hover{color:var(--sky);text-decoration:none}
+.header-cta{display:flex;gap:10px;align-items:center}
+@media(max-width:900px){nav.main{display:none}}
+
+/* Buttons */
+.btn{
+  display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;
+  font-size:1rem;border:2px solid transparent;transition:.15s ease;text-align:center;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--sky);color:#fff}
+.btn-primary:hover{background:var(--navy)}
+.btn-call{background:var(--navy);color:#fff}
+.btn-call:hover{background:var(--sky)}
+.btn-ghost{background:transparent;color:var(--navy);border-color:var(--navy)}
+.btn-ghost:hover{background:var(--navy);color:#fff}
+.btn-light{background:#fff;color:var(--navy)}
+.btn-light:hover{background:var(--sky-pale)}
+
+/* Hero */
+.hero{background:var(--navy);color:#fff;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero h1{color:#fff}
+.hero p{color:#C9DCEC;font-size:1.13rem}
+.hero img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;height:100%;object-fit:cover;min-height:320px}
+.rating-badge{
+  display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.1);
+  border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:8px 16px;margin-bottom:20px;font-weight:600;color:#fff;
+}
+.stars{color:var(--gold);letter-spacing:.12em;font-size:1.05rem}
+.hero .btn-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.page-hero{background:var(--navy);color:#fff;padding:56px 0}
+.page-hero h1{color:#fff}
+.page-hero p{color:#C9DCEC;max-width:44em;font-size:1.1rem}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr}}
+
+/* Cards / grids */
+.grid{display:grid;gap:24px}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.grid-2,.grid-3{grid-template-columns:1fr}}
+.card{
+  background:var(--white);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;box-shadow:0 4px 14px rgba(22,50,79,.05);
+}
+.card img{border-radius:10px;margin-bottom:18px;width:100%;height:210px;object-fit:cover}
+.card a.more{font-weight:700}
+.why-list{list-style:none}
+.why-list li{padding:14px 0;border-bottom:1px solid var(--border);display:flex;gap:14px}
+.why-list li:last-child{border-bottom:none}
+.why-list .tick{color:var(--sky);font-weight:800;font-size:1.2rem;line-height:1.4}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;object-fit:cover}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+
+/* Reviews */
+.review-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:28px;box-shadow:0 4px 14px rgba(22,50,79,.05)}
+.review-card .stars{font-size:1rem}
+.review-card p{font-size:1.02rem}
+.review-card .who{color:var(--muted);font-size:.9rem;font-weight:600;margin:0}
+.rating-summary{
+  background:var(--navy);color:#fff;border-radius:var(--radius);padding:36px;text-align:center;margin-bottom:36px;
+}
+.rating-summary .big{font-family:"Fraunces",Georgia,serif;font-size:3.2rem;line-height:1;color:#fff}
+.rating-summary .stars{font-size:1.5rem}
+.rating-summary p{color:#C9DCEC;margin:6px 0 0}
+
+/* Process */
+.steps{counter-reset:step;list-style:none;display:grid;gap:20px}
+.steps li{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:24px 24px 24px 84px;position:relative}
+.steps li::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;left:24px;top:20px;width:42px;height:42px;border-radius:50%;
+  background:var(--sky);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem;
+}
+.steps h3{margin-bottom:.2em}
+.steps p{margin:0;color:var(--muted)}
+
+/* CTA band */
+.cta-band{background:var(--navy);color:#fff;text-align:center;padding:64px 0}
+.cta-band h2{color:#fff}
+.cta-band p{color:#C9DCEC;max-width:40em;margin:0 auto 26px}
+.cta-band .btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+/* Areas */
+.areas{display:flex;flex-wrap:wrap;gap:10px}
+.areas span{background:var(--white);border:1px solid var(--border);border-radius:999px;padding:8px 18px;font-weight:600;color:var(--navy)}
+
+/* Form */
+form.consult{display:grid;gap:16px}
+form.consult .row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:620px){form.consult .row{grid-template-columns:1fr}}
+form.consult label{font-weight:600;color:var(--navy);display:block;margin-bottom:6px;font-size:.95rem}
+form.consult input,form.consult select,form.consult textarea{
+  width:100%;padding:13px 15px;border:1px solid var(--border);border-radius:10px;
+  font:inherit;background:#fff;color:var(--charcoal);
+}
+form.consult input:focus,form.consult select:focus,form.consult textarea:focus{
+  outline:2px solid var(--sky-light);border-color:var(--sky);
+}
+.contact-info p{margin-bottom:.4em}
+.contact-info strong{color:var(--navy)}
+
+/* Footer */
+footer.site{background:var(--navy-dark);color:#C9DCEC;padding:56px 0 28px;font-size:.96rem}
+footer.site .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+@media(max-width:900px){footer.site .cols{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){footer.site .cols{grid-template-columns:1fr}}
+footer.site h3{color:#fff;font-size:1.05rem;margin-bottom:.7em}
+footer.site a{color:#fff}
+footer.site ul{list-style:none}
+footer.site li{margin-bottom:.45em}
+footer.site .bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:36px;padding-top:20px;font-size:.86rem;color:#8FA9C2}
+footer.site .flogo{font-family:"Fraunces",Georgia,serif;font-size:1.3rem;color:#fff;font-weight:700}
