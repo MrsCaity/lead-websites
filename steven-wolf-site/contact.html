@@ -150,5 +150,20 @@
   </div>
 </footer>
 
+<div class="call-bar" role="navigation" aria-label="Quick contact">
+  <a class="call-bar-call" href="tel:+19205170992">Call (920) 517-0992</a>
+  <a class="call-bar-text" href="sms:+19205170992">Text (920) 517-0992</a>
+</div>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.card,.service-card,.review-card,.step,.steps li,.split,.rating-summary,.contact-facts,figure');
+  if(!('IntersectionObserver' in window)||!els.length){for(var i=0;i<els.length;i++){els[i].classList.add('inview');}return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
+  },{threshold:0.12});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
 </body>
 </html>

@@ -143,19 +143,19 @@
   </div>
 </section>
 
-<section>
+<section class="recent-work">
   <div class="wrap">
     <p class="eyebrow">Recent Work</p>
     <h2>From Steven's own jobs</h2>
     <p>Bathrooms are the specialty, and the craft travels. This recent install pairs flat-panel cabinetry with a subway tile backsplash and a long, clean countertop run — the same flat, tight, true tile work that goes into every shower.</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem;margin-top:1.5rem">
       <figure style="margin:0">
-        <img src="images/steven-cabinetry-wide.jpg" alt="Recent cabinetry and subway tile backsplash installation by Steven Wolf" loading="lazy" style="width:100%;height:auto;border-radius:8px">
-        <figcaption style="margin-top:.5rem;font-size:.9rem">Cabinetry and subway tile backsplash — recent install</figcaption>
+        <img src="images/steven-cabinetry-wide.jpg" alt="Recent cabinetry and subway tile backsplash installation by Steven Wolf" loading="lazy" style="width:100%;height:auto;border-radius:14px">
+        <figcaption style="font-size:.95rem">Cabinetry and subway tile backsplash — recent install</figcaption>
       </figure>
       <figure style="margin:0">
-        <img src="images/steven-cabinetry-work.jpg" alt="Steven Wolf finishing a cabinet and tile installation" loading="lazy" style="width:100%;height:auto;border-radius:8px">
-        <figcaption style="margin-top:.5rem;font-size:.9rem">Finishing touches on the same job</figcaption>
+        <img src="images/steven-cabinetry-work.jpg" alt="Steven Wolf finishing a cabinet and tile installation" loading="lazy" style="width:100%;height:auto;border-radius:14px">
+        <figcaption style="font-size:.95rem">Finishing touches on the same job</figcaption>
       </figure>
     </div>
   </div>
@@ -206,5 +206,20 @@
   </div>
 </footer>
 
+<div class="call-bar" role="navigation" aria-label="Quick contact">
+  <a class="call-bar-call" href="tel:+19205170992">Call (920) 517-0992</a>
+  <a class="call-bar-text" href="sms:+19205170992">Text (920) 517-0992</a>
+</div>
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var els=document.querySelectorAll('.card,.service-card,.review-card,.step,.steps li,.split,.rating-summary,.contact-facts,figure');
+  if(!('IntersectionObserver' in window)||!els.length){for(var i=0;i<els.length;i++){els[i].classList.add('inview');}return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
+  },{threshold:0.12});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
 </body>
 </html>
