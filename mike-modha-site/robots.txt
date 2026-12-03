@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.mikemodha.com/sitemap.xml
+Sitemap: https://mrscaity.github.io/lead-websites/mike-modha-site/sitemap.xml
