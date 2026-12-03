@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.stevenwolfremodeling.com/sitemap.xml
+Sitemap: https://mrscaity.github.io/lead-websites/steven-wolf-site/sitemap.xml
