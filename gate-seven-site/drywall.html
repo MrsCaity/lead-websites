@@ -57,8 +57,30 @@
     </a>
     <nav class="main-nav" id="main-nav" aria-label="Main">
       <ul>
-        <li><a href="index.html#services">Services</a></li>
-        <li><a href="index.html#areas">Service Areas</a></li>
+        <li class="has-drop">
+          <a href="index.html#services" aria-haspopup="true" aria-expanded="false">Services <span class="caret" aria-hidden="true">&#9662;</span></a>
+          <ul class="drop">
+          <li><a href="painting.html">Painting</a></li>
+          <li><a href="flooring.html">Flooring</a></li>
+          <li><a href="bathroom-remodeling.html">Bathroom Remodeling</a></li>
+          <li><a href="drywall.html">Drywall</a></li>
+          <li><a href="tile-work.html">Tile Work</a></li>
+          </ul>
+        </li>
+        <li class="has-drop">
+          <a href="index.html#areas" aria-haspopup="true" aria-expanded="false">Service Areas <span class="caret" aria-hidden="true">&#9662;</span></a>
+          <ul class="drop">
+          <li><a href="area-manhattan.html">Manhattan</a></li>
+          <li><a href="area-brooklyn.html">Brooklyn</a></li>
+          <li><a href="area-queens.html">Queens</a></li>
+          <li><a href="area-bronx.html">The Bronx</a></li>
+          <li><a href="area-staten-island.html">Staten Island</a></li>
+          <li><a href="area-westchester.html">Westchester County</a></li>
+          <li><a href="area-long-island.html">Long Island</a></li>
+          <li><a href="area-central-new-jersey.html">Central New Jersey</a></li>
+          <li><a href="area-south-new-jersey.html">South New Jersey</a></li>
+          </ul>
+        </li>
         <li><a href="index.html#about">About</a></li>
         <li><a href="index.html#contact">Contact</a></li>
       </ul>
@@ -240,9 +262,30 @@
 <a class="call-bar" href="tel:+19145147058">Call (914) 514-7058</a>
 
 <script>
-(function(){var b=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');if(!b||!n){return;}
-b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');});
-n.addEventListener('click',function(e){if(e.target.closest('a')){n.classList.remove('open');b.setAttribute('aria-expanded','false');}});})();
+(function(){
+var b=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');if(!b||!n){return;}
+var drops=Array.prototype.slice.call(n.querySelectorAll('.has-drop'));
+function setExp(d,v){var a=d.querySelector('a');if(a){a.setAttribute('aria-expanded',v?'true':'false');}}
+function closeAll(){drops.forEach(function(d){d.classList.remove('open');setExp(d,false);});}
+function closeMenu(){n.classList.remove('open');b.setAttribute('aria-expanded','false');}
+b.addEventListener('click',function(){var open=n.classList.toggle('open');b.setAttribute('aria-expanded',open?'true':'false');if(!open){closeAll();}});
+drops.forEach(function(d){
+  var a=d.querySelector('a');if(!a){return;}
+  a.addEventListener('click',function(e){
+    if(!d.classList.contains('open')){e.preventDefault();e.stopPropagation();closeAll();d.classList.add('open');setExp(d,true);}
+    else{closeMenu();}
+  });
+  d.addEventListener('focusin',function(){setExp(d,true);});
+  d.addEventListener('focusout',function(){if(!d.contains(document.activeElement)){setExp(d,false);}});
+});
+n.addEventListener('click',function(e){
+  var a=e.target.closest('a');if(!a){return;}
+  if(a.closest('.drop')){closeAll();closeMenu();}
+  else if(!a.closest('.has-drop')){closeMenu();}
+});
+document.addEventListener('click',function(e){if(!n.contains(e.target)){closeAll();}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();closeMenu();}});
+})();
 </script>
 
 </body>

@@ -292,3 +292,39 @@ a.svc-item .go{display:inline-block;margin-top:10px;font-family:'Montserrat',san
 .incl li::before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--red)}
 .near-band{background:var(--white)}
 @media (max-width:620px){.incl{grid-template-columns:1fr}}
+
+/* ---------- Header dropdowns ---------- */
+.main-nav li.has-drop{position:relative}
+.main-nav .caret{font-size:.58rem;margin-left:5px;vertical-align:2px}
+.main-nav .drop{
+  display:none;position:absolute;top:100%;left:0;z-index:80;
+  min-width:240px;list-style:none;padding:8px 0;
+  background:var(--white);border:1px solid var(--line);border-radius:6px;
+  box-shadow:0 16px 36px rgba(26,50,102,.18);
+}
+.main-nav li.has-drop:nth-child(2) .drop{left:auto;right:0}
+.main-nav li.has-drop:hover .drop,
+.main-nav li.has-drop:focus-within .drop,
+.main-nav li.has-drop.open .drop{display:block}
+.main-nav .drop li a{
+  display:block;padding:9px 18px;font-size:.79rem;white-space:nowrap;
+}
+.main-nav .drop li a:hover{background:var(--cream);color:var(--red-dark)}
+
+/* Homepage services section: trim the dead gap under the closing line */
+section.services{padding-bottom:48px}
+
+/* Dropdowns inside the mobile hamburger menu: expandable sections */
+@media (max-width:960px){
+  .main-nav .drop{
+    position:static;min-width:0;display:none;
+    border:none;border-radius:0;box-shadow:none;background:transparent;
+    padding:0 0 8px 16px;
+  }
+  .main-nav li.has-drop:hover .drop,
+  .main-nav li.has-drop:focus-within .drop{display:none}
+  .main-nav li.has-drop.open .drop{display:block}
+  .main-nav .drop li{border-top:none}
+  .main-nav .drop li a{padding:10px 2px;font-size:.79rem}
+  .main-nav .drop li a:hover{background:transparent}
+}
