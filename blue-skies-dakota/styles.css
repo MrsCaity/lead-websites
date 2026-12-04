@@ -153,6 +153,19 @@ section{padding:84px 0}
 .about-points strong{font-family:'Montserrat',sans-serif;color:#fff;display:block;margin-bottom:3px}
 .about-points span{font-size:.95rem}
 
+/* ---------- Reviews ---------- */
+.review-card{
+  background:var(--cream);border:1px solid var(--line);border-radius:6px;padding:28px;
+  display:flex;flex-direction:column;
+}
+.review-card .stars{color:var(--amber);font-size:1.05rem;letter-spacing:.18em;margin-bottom:14px}
+.review-card .quote{color:var(--ink);margin-bottom:16px}
+.review-card .who{
+  margin-top:auto;font-family:'Montserrat',sans-serif;font-weight:600;
+  font-size:.85rem;color:var(--navy);
+}
+.reviews-note{margin-top:28px;font-family:'Montserrat',sans-serif;font-weight:600;color:var(--navy)}
+
 /* ---------- Service area ---------- */
 .areas{background:var(--cream)}
 .areas-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
