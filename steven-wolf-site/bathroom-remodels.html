@@ -31,10 +31,10 @@
 <body>
 
 <div class="trust-strip">Steven Wolf <span class="sep">·</span> Bathroom Remodeling &amp; Custom Tile <span class="sep">·</span> Northeast Wisconsin</div>
-<header class="site">
+<header class="site collapsible">
   <div class="wrap">
     <a class="logo" href="index.html">Steven Wolf <span>Bathroom Remodeling &amp; Custom Tile</span></a>
-    <nav class="main" aria-label="Main">
+    <nav class="main" id="main-nav" aria-label="Main">
         <a href="index.html">Home</a>
         <a href="bathroom-remodels.html" aria-current="page">Bathroom Remodels</a>
         <a href="tile-showers.html">Tile Showers</a>
@@ -44,6 +44,7 @@
       <a class="phone-link" href="tel:+19205170992">(920) 517-0992</a>
       <a class="btn" href="contact.html">Request a Free Consultation</a>
     </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -205,6 +206,14 @@ document.documentElement.classList.add('js');
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
   },{threshold:0.12});
   els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');
+  if(!t||!n){return;}
+  t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
 })();
 </script>
 </body>

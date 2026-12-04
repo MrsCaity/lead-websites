@@ -100,10 +100,10 @@
 <body>
 
 <div class="trust-strip">Steven Wolf <span class="sep">·</span> Bathroom Remodeling &amp; Custom Tile <span class="sep">·</span> Northeast Wisconsin</div>
-<header class="site">
+<header class="site collapsible">
   <div class="wrap">
     <a class="logo" href="index.html">Steven Wolf <span>Bathroom Remodeling &amp; Custom Tile</span></a>
-    <nav class="main" aria-label="Main">
+    <nav class="main" id="main-nav" aria-label="Main">
         <a href="index.html" aria-current="page">Home</a>
         <a href="bathroom-remodels.html">Bathroom Remodels</a>
         <a href="tile-showers.html">Tile Showers</a>
@@ -113,6 +113,7 @@
       <a class="phone-link" href="tel:+19205170992">(920) 517-0992</a>
       <a class="btn" href="contact.html">Request a Free Consultation</a>
     </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -152,6 +153,10 @@
     <div class="svc-rows">
       <article class="svc-row">
         <span class="marker">— 01 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80" alt="Freestanding tub beside a white vessel-sink vanity" width="900" height="675" loading="lazy">
+          <figcaption>Freestanding tub and vessel-sink vanity</figcaption>
+        </figure>
         <div>
           <h3>Bathroom Remodeling</h3>
           <p class="tagline">One room, one craftsman</p>
@@ -166,6 +171,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 02 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" alt="Glass walk-in shower with a rainfall head beside a double vanity" width="900" height="675" loading="lazy">
+          <figcaption>Glass walk-in shower with a rainfall head</figcaption>
+        </figure>
         <div>
           <h3>Custom Tile Showers</h3>
           <p class="tagline">Sealed, sloped, set by hand</p>
@@ -180,6 +189,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 03 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80" alt="Pedestal sink and toilet over a black-and-white checkered tile floor" width="900" height="675" loading="lazy">
+          <figcaption>Black-and-white checkered tile floor</figcaption>
+        </figure>
         <div>
           <h3>Floor Tile</h3>
           <p class="tagline">Flat, true, and warm</p>
@@ -194,6 +207,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 04 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=80" alt="Freestanding soaking tub against a textured stone wall" width="900" height="675" loading="lazy">
+          <figcaption>Soaking tub set on a stone floor</figcaption>
+        </figure>
         <div>
           <h3>Heated Floors</h3>
           <p class="tagline">Warmth underfoot</p>
@@ -208,6 +225,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 05 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80&crop=top" alt="Tiled walls inside a glass shower enclosure" width="900" height="675" loading="lazy">
+          <figcaption>Tiled walls inside a glass shower enclosure</figcaption>
+        </figure>
         <div>
           <h3>Waterproofing</h3>
           <p class="tagline">The layer that decides everything</p>
@@ -384,6 +405,14 @@ document.documentElement.classList.add('js');
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
   },{threshold:0.12});
   els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');
+  if(!t||!n){return;}
+  t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
 })();
 </script>
 </body>
