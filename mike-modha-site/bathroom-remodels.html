@@ -38,10 +38,10 @@
 </head>
 <body>
 <div class="trust-strip">Mike Modha <span class="sep">·</span> Bathroom Remodeling <span class="sep">·</span> Greater Boston</div>
-<header class="site">
+<header class="site collapsible">
   <div class="wrap">
     <a class="logo" href="index.html" aria-label="Mike Modha — Bathroom Remodeling, home">Mike Modha <span>Bathroom Remodeling</span></a>
-    <nav class="main" aria-label="Main navigation">
+    <nav class="main" id="main-nav" aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="bathroom-remodels.html" aria-current="page">Bathroom Remodels</a>
         <a href="contact.html">Contact</a>
@@ -50,6 +50,7 @@
       <a class="phone-link" href="tel:+16178571783">(617) 857-1783</a>
       <a class="btn" href="contact.html">Request a Free Consultation</a>
     </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 <main>
@@ -221,6 +222,14 @@ document.documentElement.classList.add('js');
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
   },{threshold:0.12});
   els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');
+  if(!t||!n){return;}
+  t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
 })();
 </script>
 </body>
