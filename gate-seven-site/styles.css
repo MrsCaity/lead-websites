@@ -92,12 +92,12 @@ section{padding:84px 0}
 .hero-in{position:relative;display:grid;grid-template-columns:1.25fr .85fr;gap:48px;align-items:center}
 .hero h1{color:#fff;font-size:2.9rem;font-weight:800;margin-bottom:18px}
 .hero .sub{font-size:1.13rem;color:#EDEBE4;max-width:34rem;margin-bottom:26px}
-/* ---------- Trust strip (under the hero, every page) ---------- */
+/* ---------- Trust strip (top bar above the header, every page) ---------- */
 .trust-strip{
-  background:var(--navy-deep);color:#F4F1E8;
-  font-family:'Montserrat',sans-serif;font-size:.72rem;font-weight:600;
-  letter-spacing:.2em;text-transform:uppercase;
-  text-align:center;padding:11px 18px;line-height:1.5;
+  background:var(--navy-deep);color:#F4F1E8;width:100%;
+  font-family:'Montserrat',sans-serif;font-size:.75rem;font-weight:600;
+  letter-spacing:.18em;text-transform:uppercase;
+  text-align:center;padding:10px 16px;line-height:1.6;
 }
 .trust-strip .sep{color:var(--red);margin:0 .7em}
 .trust-strip .star{color:var(--red)}
