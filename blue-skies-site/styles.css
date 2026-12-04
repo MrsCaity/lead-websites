@@ -367,12 +367,76 @@ footer.site .stars{font-size:.9rem}
 /* ---------- Scroll reveal (hidden state only when JS adds .js) ---------- */
 .js .card:not(.inview),.js .service-card:not(.inview),.js .review-card:not(.inview),
 .js .step:not(.inview),.js .steps li:not(.inview),.js .split:not(.inview),
-.js .rating-summary:not(.inview),.js .contact-facts:not(.inview),.js figure:not(.inview){
+.js .rating-summary:not(.inview),.js .contact-facts:not(.inview),.js figure:not(.inview),
+.js .svc-row:not(.inview),.js .faq-item:not(.inview),.js .stat:not(.inview){
   opacity:0;transform:translateY(16px);
 }
-.card,.service-card,.review-card,.split,.rating-summary,.contact-facts,figure{
+.card,.service-card,.review-card,.split,.rating-summary,.contact-facts,figure,.svc-row,.faq-item,.stat{
   transition:opacity .6s ease,transform .6s ease;
 }
+
+
+/* ---------- Stat strip ---------- */
+.stat-strip{background:var(--paper);border-bottom:1px solid var(--line)}
+.stat-grid{display:grid;grid-template-columns:repeat(4,1fr)}
+.stat{padding:40px 26px 36px;text-align:center;border-left:1px solid var(--line-soft)}
+.stat:first-child{border-left:none}
+.stat .num{
+  display:block;font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:3.1rem;line-height:1;font-weight:500;color:var(--charcoal);
+}
+.stat .lbl{
+  display:block;margin-top:11px;font-size:.72rem;font-weight:600;
+  letter-spacing:.22em;text-transform:uppercase;color:var(--gold-deep);
+}
+@media(max-width:760px){
+  .stat-grid{grid-template-columns:1fr 1fr}
+  .stat{padding:28px 16px 24px;border-top:1px solid var(--line-soft)}
+  .stat:nth-child(odd){border-left:none}
+  .stat:nth-child(-n+2){border-top:none}
+  .stat .num{font-size:2.45rem}
+}
+
+/* ---------- Service rows ---------- */
+.svc-rows{margin-top:10px}
+.svc-row{
+  display:grid;grid-template-columns:118px 1fr;gap:30px;
+  padding:38px 0 42px;border-top:1px solid var(--line);
+}
+.svc-row:last-child{border-bottom:1px solid var(--line)}
+.svc-row .marker{
+  font-size:.82rem;font-weight:600;letter-spacing:.2em;color:var(--gold-deep);
+  padding-top:12px;white-space:nowrap;
+}
+.svc-row h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.85rem;font-weight:600;margin-bottom:.12em}
+.svc-row .tagline{
+  font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;
+  font-size:1.14rem;color:var(--gold-deep);margin-bottom:.5em;
+}
+.svc-row .desc{color:var(--muted);max-width:46em;margin-bottom:0}
+.svc-row ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 28px}
+.svc-row ul li{display:flex;gap:11px;font-size:.97rem;align-items:flex-start}
+.svc-row ul li .tick{color:var(--gold-deep);font-weight:600;line-height:1.6}
+.svc-row .more{margin-top:18px}
+@media(max-width:1020px){.svc-row ul{grid-template-columns:1fr 1fr}}
+@media(max-width:640px){
+  .svc-row{grid-template-columns:1fr;gap:6px;padding:28px 0 30px}
+  .svc-row .marker{padding-top:0}
+  .svc-row ul{grid-template-columns:1fr}
+}
+
+/* ---------- Process step tag line ---------- */
+.step .tag{
+  display:block;margin-top:14px;font-size:.7rem;font-weight:600;
+  letter-spacing:.2em;text-transform:uppercase;color:var(--gold-deep);
+}
+.section--charcoal .step .tag{color:var(--gold)}
+
+/* ---------- FAQ ---------- */
+.faq-list{margin-top:38px;border-top:1px solid var(--line)}
+.faq-item{padding:30px 0;border-bottom:1px solid var(--line)}
+.faq-item h3{font-family:"Cormorant Garamond",Georgia,serif;font-size:1.55rem;font-weight:600;margin-bottom:.35em}
+.faq-item p{color:var(--muted);max-width:46em;margin:0}
 
 /* ---------- Mobile call bar ---------- */
 .call-bar{display:none}
