@@ -101,6 +101,7 @@ section{padding:84px 0}
 }
 .trust-strip .sep{color:var(--red);margin:0 .7em}
 .trust-strip .star{color:var(--red)}
+.trust-strip a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .hero-actions{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
 .phone-link{color:#fff;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.05rem;text-underline-offset:5px}
 .phone-link:hover{color:var(--red)}
