@@ -215,23 +215,23 @@ section{padding:84px 0}
 .footer-bottom .sep{margin:0 8px;color:rgba(255,255,255,.35)}
 
 /* ---------- Area pages ---------- */
-.area-hero{
-  position:relative;color:#fff;padding:84px 0 88px;
-  background:var(--navy) center/cover no-repeat;
-}
-.area-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,22,48,.84),rgba(10,22,48,.55))}
-.area-hero .wrap{position:relative}
-.area-hero h1{color:#fff;font-size:2.6rem;font-weight:800;margin-bottom:16px;max-width:46rem}
-.area-hero .intro{font-size:1.1rem;color:#EDEBE4;max-width:42rem;margin-bottom:24px}
 .svc-list{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .svc-item{background:#fff;border:1px solid var(--line);border-radius:6px;padding:24px}
 .svc-item h3{font-size:1.05rem;margin-bottom:7px}
 .svc-item p{color:var(--muted);font-size:.94rem}
-.request-band{background:var(--cream)}
-.request-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
-.request-grid h2{font-size:1.9rem;margin-bottom:12px}
-.request-grid p{color:var(--muted);margin-bottom:16px}
 .call-lines{margin:22px 0}
+.call-lines a{
+  display:block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.25rem;
+  color:var(--navy);text-decoration:none;margin-bottom:6px;
+}
+.call-lines a:hover{color:var(--red-dark)}
+.call-lines span{display:block;font-family:'Inter',sans-serif;font-weight:600;font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+/* Contact lines + outside-area line inside the (dark) hero */
+.hero .call-lines{margin:28px 0 0}
+.hero .call-lines a{color:#fff}
+.hero .call-lines a:hover{color:var(--red)}
+.hero .call-lines span{color:#B9C4D4}
+.hero .human-line{margin-top:18px}
 .call-lines a{
   display:block;font-family:'Montserrat',sans-serif;font-weight:700;font-size:1.25rem;
   color:var(--navy);text-decoration:none;margin-bottom:6px;
@@ -262,7 +262,7 @@ section{padding:84px 0}
   .card-grid{grid-template-columns:1fr 1fr}
   .about-split{grid-template-columns:1fr}
   .about-photo{min-height:280px}
-  .areas-grid,.request-grid{grid-template-columns:1fr}
+  .areas-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr}
   .svc-list{grid-template-columns:1fr 1fr}
   .header-call .call-txt{display:none}
@@ -274,7 +274,6 @@ section{padding:84px 0}
   .footer-grid{grid-template-columns:1fr}
   .header-cta{display:none}
   .request-card .row2{grid-template-columns:1fr}
-  .area-hero h1{font-size:2rem}
   .cta-band h2{font-size:1.8rem}
   .call-bar{display:block}
   body{padding-bottom:52px}
