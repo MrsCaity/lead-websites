@@ -279,3 +279,16 @@ section{padding:84px 0}
   .call-bar{display:block}
   body{padding-bottom:52px}
 }
+
+/* ---------- Matrix pages (SEO rebuild) ---------- */
+a.svc-item{display:block;text-decoration:none;color:inherit;transition:border-color .2s}
+a.svc-item:hover{border-color:var(--red)}
+a.svc-item .go{display:inline-block;margin-top:10px;font-family:'Montserrat',sans-serif;font-weight:700;font-size:.74rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red-dark)}
+.crumbs{font-size:.85rem;color:#EDEBE4;margin-bottom:16px}
+.crumbs a{color:#fff;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.45)}
+.crumbs a:hover{color:var(--red)}
+.incl{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:0 32px;max-width:52rem}
+.incl li{padding:11px 0 11px 26px;border-bottom:1px solid var(--line);position:relative;color:var(--muted)}
+.incl li::before{content:"";position:absolute;left:2px;top:19px;width:9px;height:9px;border-radius:50%;background:var(--red)}
+.near-band{background:var(--white)}
+@media (max-width:620px){.incl{grid-template-columns:1fr}}
