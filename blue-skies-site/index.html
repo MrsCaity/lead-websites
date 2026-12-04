@@ -111,10 +111,10 @@
 
 <div class="trust-strip">5.0 ★ <span class="sep">·</span> 95 Five-Star Reviews <span class="sep">·</span> BBB A+ Accredited <span class="sep">·</span> Veteran Owned <span class="sep">·</span> Watkinsville, Georgia</div>
 
-<header class="site">
+<header class="site collapsible">
   <div class="wrap">
     <a class="logo" href="index.html"><img src="images/logo.jpg" alt="Blue Skies Kitchen and Bath" width="192" height="192"></a>
-    <nav class="main" aria-label="Main navigation">
+    <nav class="main" id="main-nav" aria-label="Main navigation">
       <a href="bathroom-remodels.html">Bathrooms</a>
       <a href="kitchen-remodels.html">Kitchens</a>
       <a href="basement-finishing.html">Basements</a>
@@ -126,6 +126,7 @@
       <a class="phone-link" href="tel:+17067051277">(706) 705-1277</a>
       <a class="btn" href="contact.html">Request a Free Consultation</a>
     </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -165,6 +166,10 @@
     <div class="svc-rows">
       <article class="svc-row">
         <span class="marker">— 01 ◈</span>
+        <figure>
+          <img src="images/bathroom-vanity.jpg" alt="Bathroom remodel with a double vanity and glass tile shower by Blue Skies Kitchen and Bath in Watkinsville, GA" width="781" height="586" loading="lazy">
+          <figcaption>A Blue Skies bathroom, Watkinsville</figcaption>
+        </figure>
         <div>
           <h3>Bathroom Remodels</h3>
           <p class="tagline">Calm, start to finish</p>
@@ -179,6 +184,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 02 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80" alt="Glass walk-in shower with a rainfall head beside a double vanity" width="900" height="675" loading="lazy">
+          <figcaption>Glass walk-in shower and double vanity</figcaption>
+        </figure>
         <div>
           <h3>Kitchen Remodels</h3>
           <p class="tagline">The room that gathers</p>
@@ -193,6 +202,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 03 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=900&q=80" alt="Pedestal sink and toilet over a black-and-white checkered tile floor" width="900" height="675" loading="lazy">
+          <figcaption>Pedestal sink over a checkered tile floor</figcaption>
+        </figure>
         <div>
           <h3>Basement Finishing</h3>
           <p class="tagline">Space, finished properly</p>
@@ -207,6 +220,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 04 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80" alt="Freestanding tub beside a white vessel-sink vanity" width="900" height="675" loading="lazy">
+          <figcaption>Freestanding tub and vessel-sink vanity</figcaption>
+        </figure>
         <div>
           <h3>Cabinets</h3>
           <p class="tagline">Designed, then fitted</p>
@@ -221,6 +238,10 @@
       </article>
       <article class="svc-row">
         <span class="marker">— 05 ◈</span>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=80" alt="Freestanding soaking tub against a textured stone wall" width="900" height="675" loading="lazy">
+          <figcaption>Soaking tub against a stone wall</figcaption>
+        </figure>
         <div>
           <h3>Outdoor Living</h3>
           <p class="tagline">Evenings, extended</p>
@@ -426,6 +447,14 @@ document.documentElement.classList.add('js');
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
   },{threshold:0.12});
   els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');
+  if(!t||!n){return;}
+  t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
 })();
 </script>
 </body>

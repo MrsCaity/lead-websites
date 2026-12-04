@@ -21,10 +21,10 @@
 
 <div class="trust-strip">5.0 ★ <span class="sep">·</span> 95 Five-Star Reviews <span class="sep">·</span> Veteran Owned <span class="sep">·</span> Watkinsville, Georgia</div>
 
-<header class="site">
+<header class="site collapsible">
   <div class="wrap">
     <a class="logo" href="index.html"><img src="images/logo.jpg" alt="Blue Skies Kitchen and Bath" width="192" height="192"></a>
-    <nav class="main" aria-label="Main navigation">
+    <nav class="main" id="main-nav" aria-label="Main navigation">
       <a href="bathroom-remodels.html">Bathrooms</a>
       <a href="kitchen-remodels.html">Kitchens</a>
       <a href="basement-finishing.html">Basements</a>
@@ -36,6 +36,7 @@
       <a class="phone-link" href="tel:+17067051277">(706) 705-1277</a>
       <a class="btn" href="contact.html">Request a Free Consultation</a>
     </div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
@@ -155,6 +156,14 @@ document.documentElement.classList.add('js');
     entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('inview');io.unobserve(en.target);}});
   },{threshold:0.12});
   els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var t=document.querySelector('.nav-toggle'),n=document.getElementById('main-nav');
+  if(!t||!n){return;}
+  t.addEventListener('click',function(){
+    var open=n.classList.toggle('open');
+    t.setAttribute('aria-expanded',open?'true':'false');
+  });
 })();
 </script>
 </body>
