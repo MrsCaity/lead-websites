@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mrscaity.github.io/lead-websites/gate-seven-site/sitemap.xml
