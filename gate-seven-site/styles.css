@@ -374,3 +374,12 @@ section.services{padding-bottom:48px}
   .main-nav .drop li a{padding:10px 2px;font-size:.79rem}
   .main-nav .drop li a:hover{background:transparent}
 }
+
+/* Recent work carousel */
+.work-carousel-section{padding:64px 0 60px;background:var(--cream)}
+.work-carousel{overflow:hidden;margin-top:30px}
+.work-track{display:flex;gap:16px;width:max-content;animation:workslide 110s linear infinite}
+.work-carousel:hover .work-track{animation-play-state:paused}
+.work-track img{height:250px;width:auto;max-width:none;border-radius:10px;object-fit:cover}
+@keyframes workslide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.work-track{animation:none}}
