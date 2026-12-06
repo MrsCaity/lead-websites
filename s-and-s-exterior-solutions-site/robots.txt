@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mrscaity.github.io/lead-websites/s-and-s-exterior-solutions-site/sitemap.xml
