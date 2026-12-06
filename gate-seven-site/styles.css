@@ -383,3 +383,14 @@ section.services{padding-bottom:48px}
 .work-track img{height:250px;width:auto;max-width:none;border-radius:10px;object-fit:cover}
 @keyframes workslide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion: reduce){.work-track{animation:none}}
+
+/* ---------- Reviews carousel ---------- */
+.reviews-section{padding:64px 0 60px;background:var(--white)}
+.reviews-carousel{overflow:hidden;margin-top:30px}
+.reviews-track{display:flex;gap:16px;width:max-content;animation:reviewslide 95s linear infinite}
+.reviews-carousel:hover .reviews-track{animation-play-state:paused}
+.reviews-track .review-card{width:340px;flex:none}
+@keyframes reviewslide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (hover:none){.reviews-carousel{overflow-x:auto;scroll-snap-type:x mandatory}.reviews-track{animation:none}.reviews-track .review-card{scroll-snap-align:start}}
+@media (max-width:620px){.reviews-track .review-card{width:82vw}}
+@media (prefers-reduced-motion: reduce){.reviews-track{animation:none}}
