@@ -1,6 +1,6 @@
 # Gate Seven Contracting
 
-> Gate Seven Contracting Inc. is an owner-led general contracting company based on Staten Island, New York, in business since 2021. Owner Vassilios Roussopoulos personally quotes, runs, and stands behind every job. The company provides painting, flooring, bathroom remodeling, drywall, and tile work for homes across the five boroughs of New York City, Westchester County, Long Island, and central and south New Jersey. Every project starts with a free estimate, and warranties are offered on the work.
+> Gate Seven Contracting Inc. is an owner-led general contracting company based on Staten Island, New York, in business since 2021. Owner Vassilios Roussopoulos personally quotes, runs, and stands behind every job. The company provides painting, flooring, remodeling, drywall, and tile work for homes across the five boroughs of New York City, Westchester County, Long Island, and central and south New Jersey. Every project starts with a free estimate, and warranties are offered on the work.
 
 ## Key facts
 - Business name: Gate Seven Contracting Inc.
@@ -9,7 +9,7 @@
 - Email: Vassilir@gatesevencontracting.com
 - Address: 286 Armstrong Ave, Staten Island, NY
 - In business since: 2021
-- Services: painting, flooring, bathroom remodeling, drywall, tile work, and larger home renovations that combine them
+- Services: painting, flooring, remodeling, drywall, tile work, and larger home renovations that combine them
 - Areas served: Manhattan, Brooklyn, Queens, The Bronx, Staten Island, Westchester County, Long Island, Central New Jersey, and South New Jersey
 - Estimates: free, with no obligation
 - Warranties: offered on the work
@@ -17,7 +17,7 @@
 - Reviews on Angi's List: https://www.angi.com/companylist/us/ny/staten-island/gate-seven-contracting-inc-reviews-10067761.htm
 
 ## Homepage
-- [Gate Seven Contracting — home](https://mrscaity.github.io/lead-websites/gate-seven-site/index.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall across the five boroughs, Westchester, Long Island, and central and south New Jersey. Owner led. Call (914) 514-7058 for a free estimate.
+- [Gate Seven Contracting — home](https://mrscaity.github.io/lead-websites/gate-seven-site/index.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall across the five boroughs, Westchester, Long Island, and central and south New Jersey. Owner led. Call (914) 514-7058 for a free estimate.
 
 ## Services
 - [Painting — service overview](https://mrscaity.github.io/lead-websites/gate-seven-site/painting.html): Gate Seven Contracting is an owner-led painting contractor for homes across NYC, Westchester, Long Island, and New Jersey. Interior and exterior painting, free estimates. Call (914) 514-7058.
@@ -27,15 +27,15 @@
 - [Tile Work — service overview](https://mrscaity.github.io/lead-websites/gate-seven-site/tile-work.html): Ceramic and porcelain tile installed by Gate Seven Contracting: bathroom floors, shower walls, tub surrounds, and backsplashes across NYC, Westchester, Long Island, and New Jersey. Call (914) 514-7058.
 
 ## Service areas
-- [Manhattan — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-manhattan.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Manhattan. Owner led, free estimates. Call (914) 514-7058.
-- [Brooklyn — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-brooklyn.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Brooklyn. Owner led, free estimates. Call (914) 514-7058.
-- [Queens — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-queens.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Queens. Owner led, free estimates. Call (914) 514-7058.
-- [The Bronx — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-bronx.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in The Bronx. Owner led, free estimates. Call (914) 514-7058.
-- [Staten Island — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-staten-island.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Staten Island. Owner led, free estimates. Call (914) 514-7058.
-- [Westchester County — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-westchester.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Westchester County. Owner led, free estimates. Call (914) 514-7058.
-- [Long Island — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-long-island.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Long Island. Owner led, free estimates. Call (914) 514-7058.
-- [Central New Jersey — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-central-new-jersey.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in Central New Jersey. Owner led, free estimates. Call (914) 514-7058.
-- [South New Jersey — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-south-new-jersey.html): Gate Seven Contracting paints, lays flooring, remodels bathrooms, and hangs drywall in South New Jersey. Owner led, free estimates. Call (914) 514-7058.
+- [Manhattan — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-manhattan.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Manhattan. Owner led, free estimates. Call (914) 514-7058.
+- [Brooklyn — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-brooklyn.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Brooklyn. Owner led, free estimates. Call (914) 514-7058.
+- [Queens — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-queens.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Queens. Owner led, free estimates. Call (914) 514-7058.
+- [The Bronx — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-bronx.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in The Bronx. Owner led, free estimates. Call (914) 514-7058.
+- [Staten Island — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-staten-island.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Staten Island. Owner led, free estimates. Call (914) 514-7058.
+- [Westchester County — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-westchester.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Westchester County. Owner led, free estimates. Call (914) 514-7058.
+- [Long Island — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-long-island.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Long Island. Owner led, free estimates. Call (914) 514-7058.
+- [Central New Jersey — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-central-new-jersey.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in Central New Jersey. Owner led, free estimates. Call (914) 514-7058.
+- [South New Jersey — area overview](https://mrscaity.github.io/lead-websites/gate-seven-site/area-south-new-jersey.html): Gate Seven Contracting paints, lays flooring, remodels homes, and hangs drywall in South New Jersey. Owner led, free estimates. Call (914) 514-7058.
 
 ## Services by area
 - [Painting in Manhattan](https://mrscaity.github.io/lead-websites/gate-seven-site/painting-manhattan.html): Painting a Manhattan apartment starts long before the first drop cloth, with board packages, building rules, and freight elevator reservations.
