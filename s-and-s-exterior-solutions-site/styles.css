@@ -388,3 +388,21 @@ section.services{padding-bottom:48px}
 .btn-amber{background:var(--red);color:#fff}
 .btn-amber:hover{background:var(--red-dark)}
 .review-card .stars{color:#C6A15B}
+
+/* Carousels: review carousel + photo carousel, bottom block on every page */
+.carousel{margin-top:44px}
+.car-viewport{overflow:hidden}
+.car-track{display:flex;transition:transform .55s ease}
+.car-slide{flex:0 0 100%;box-sizing:border-box;padding:2px}
+.car-slide .review-card{max-width:46rem;margin:0 auto}
+.photo-slide{margin:0}
+.photo-slide img{width:100%;height:430px;object-fit:cover;display:block;border-radius:6px}
+.photo-slide figcaption{padding:12px 4px 0;color:var(--muted);font-size:.95rem;text-align:center}
+.car-controls{display:flex;align-items:center;justify-content:center;gap:18px;margin-top:22px}
+.car-btn{width:42px;height:42px;border-radius:50%;border:1px solid var(--navy);background:transparent;color:var(--navy);font-size:1.5rem;line-height:1;cursor:pointer}
+.car-btn:hover{background:var(--navy);color:#fff}
+.car-dots{display:flex;gap:8px}
+.car-dot{width:10px;height:10px;border-radius:50%;border:0;background:#C9CFDD;cursor:pointer;padding:0}
+.car-dot.active{background:#E8912D}
+.gallery{background:var(--cream)}
+@media (max-width:620px){.photo-slide img{height:280px}}
