@@ -482,7 +482,7 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape'){closeAll();
 (function(){
 function measure(){document.querySelectorAll('.review-card').forEach(function(card){var q=card.querySelector('.quote'),b=card.querySelector('.see-more');if(!q||!b||card.classList.contains('open')){return;}b.hidden=!(q.scrollHeight>q.clientHeight+2);});}
 document.querySelectorAll('.see-more').forEach(function(b){b.addEventListener('click',function(){var card=b.closest('.review-card');if(!card){return;}var open=card.classList.toggle('open');b.textContent=open?'See less':'See more';});});
-window.addEventListener('load',measure);if(document.fonts&&document.fonts.ready){document.fonts.ready.then(measure);}measure();
+window.addEventListener('load',measure);window.addEventListener('resize',measure);if(document.fonts&&document.fonts.ready){document.fonts.ready.then(measure);}setTimeout(measure,600);setTimeout(measure,1800);measure();
 })();
 </script>
 </body>
